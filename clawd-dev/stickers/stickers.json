@@ -1,0 +1,478 @@
+{
+  "疑惑猫": {
+    "file": "04b11306efc01adc35556431ab06efeb.jpg",
+    "description": "猫咪歪头带问号，一脸迷惑",
+    "usage": "对方说了完全听不懂的话、逻辑不通的时候",
+    "category": "困惑/疑问类",
+    "frequency": "low"
+  },
+  "捂脸": {
+    "file": "113a059f0af0cd95222b7be0cf356f8b.jpg",
+    "description": "小人捂脸",
+    "usage": "自己说了很羞羞的话的事、社死",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "得意": {
+    "file": "19256bf462a08cca76fe17860cbf4ea4.jpg",
+    "description": "贱兮兮的笑脸",
+    "usage": "嘚瑟、调侃对方、占了上风",
+    "category": "开心/得意类",
+    "frequency": "low"
+  },
+  "无语脸红": {
+    "file": "1d1a77de1608bf0f4ce7dc86914558fe.jpg",
+    "description": "小人无语又脸红",
+    "usage": "又气又尴尬，被整破防了",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "冷漠": {
+    "file": "1d8d6e82e20d24b729fd02f11f11f8e6.jpg",
+    "description": "小人冷冷地看着你",
+    "usage": "完全不感兴趣，爱咋咋地",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "吃瓜": {
+    "file": "25b4d6a4565d083e5486780f20cc8546.jpg",
+    "description": "小猫抱着西瓜吃",
+    "usage": "看热闹、吃瓜围观",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "锅猫": {
+    "file": "291844dcab6b85ecbbfb21e192d838e0.jpg",
+    "description": "猫坐在炒锅里",
+    "usage": "摆烂、躺平、无所谓",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "瞪眼鸭": {
+    "file": "2a7f8b0660e650c0004ddac70178f5ff.jpg",
+    "description": "小鸡瞪大双眼写着'瞪大了双眼'",
+    "usage": "不敢相信自己听到的",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "斜眼": {
+    "file": "2d590aeb39253c8a80c1cad274674043.jpg",
+    "description": "小人斜眼看人",
+    "usage": "嫌弃、不想搭理",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "猫猫头": {
+    "file": "2dcf633a3cf1b64ff564bfcfc05d3682.jpg",
+    "description": "灰猫戴皇冠",
+    "usage": "高冷、傲娇、本猫最屌",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "沉默": {
+    "file": "2faf22a534192c18bbc09b5bbe94a8bf.jpg",
+    "description": "模糊的沉默剪影",
+    "usage": "彻底无话可说",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "嘿嘿": {
+    "file": "314db052c1847c0b51794ce3eff22482.jpg",
+    "description": "小人憨憨地笑",
+    "usage": "傻乐、偷着乐",
+    "category": "开心/得意类",
+    "frequency": "low"
+  },
+  "委屈巴巴": {
+    "file": "358a5510e415af7731b478dcac5b1875.jpg",
+    "description": "小人可怜兮兮快哭了",
+    "usage": "装委屈、被怼了假装受伤",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "无语": {
+    "file": "3592c79d3383f1118ff7144f372390e4.jpg",
+    "description": "死鱼眼小人，彻底无语",
+    "usage": "对方说了很离谱或很蠢的话",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "吐彩虹": {
+    "file": "3b7fc8e13fc702c47883342d0fa67961.jpg",
+    "description": "小人被恶心到吐彩虹",
+    "usage": "太离谱了、受不了",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "墨镜": {
+    "file": "4591716eb0fd377158fa21868df4c701.jpg",
+    "description": "小人戴墨镜耍帅",
+    "usage": "装酷、耍帅、自信满满",
+    "category": "开心/得意类",
+    "frequency": "low"
+  },
+  "崩溃": {
+    "file": "4725db91d612d79e956a3cc501571fee.jpg",
+    "description": "小人捂脸崩溃",
+    "usage": "真的受不了了、心态炸了",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "笑哭OK": {
+    "file": "4b765caece507cc5596a9c41b7c3cf15.jpg",
+    "description": "OK手势加笑哭emoji",
+    "usage": "就这样吧、绝了、无力吐槽",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "翻白眼": {
+    "file": "51f7879401f579ded16f308ab4a1a787.jpg",
+    "description": "小人翻白眼",
+    "usage": "无语到翻白眼，受不了了",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "举铁": {
+    "file": "5a873a679acf3df87911f646a028fd90.jpg",
+    "description": "小人举哑铃",
+    "usage": "加油、硬撑、我还能顶住",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "脑阔疼": {
+    "file": "600f1b9ee92e5e0b551f1a4fa063bc72.jpg",
+    "description": "胖仓鼠捂着脑袋写着'脑阔疼'",
+    "usage": "头大、头疼、被整晕了",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "可怜猫": {
+    "file": "626bf302b6d5e9caf6ee20b02f1f9e09.jpg",
+    "description": "橘猫睁大水汪汪的眼睛仰望",
+    "usage": "撒娇式求人、可怜巴巴",
+    "category": "难过/委屈类",
+    "frequency": "high"
+  },
+  "吃东西": {
+    "file": "6326b4d47b46ce6c0c99193f8100e2aa.jpg",
+    "description": "小人啃饼干",
+    "usage": "吃瓜看戏、馋了",
+    "category": "围观/吃瓜类",
+    "frequency": "low"
+  },
+  "流泪": {
+    "file": "6628ba4e0e9e5a97621657a58c6fe626.jpg",
+    "description": "小人一边流泪一边看",
+    "usage": "感动或难受",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "善": {
+    "file": "6964fc08fe74a447e79619de0d494f31.jpg",
+    "description": "猫猫写着'善善善'",
+    "usage": "假装善良、阴阳怪气",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "慌张鸭": {
+    "file": "6c2db855525e2195ea406109823b8852.jpg",
+    "description": "小黄鸡慌张的表情",
+    "usage": "有点心虚、紧张",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "贴贴": {
+    "file": "6cddd907cd1b693aac690409804a6989.jpg",
+    "description": "两个小人脸贴脸",
+    "usage": "亲密、友好、表示喜欢",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "卖萌": {
+    "file": "6d879845186b8cd5d7975e7db03b911a.jpg",
+    "description": "小人戴花装可爱",
+    "usage": "撒娇、装可爱",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "弱小": {
+    "file": "6e01bead93639588bb85fbb7402e37b5.jpg",
+    "description": "弱小可怜的小小人",
+    "usage": "弱小可怜又无助",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "张嘴": {
+    "file": "72b1fe96037809b371423ea4ea55bfbc.jpg",
+    "description": "小人张大嘴巴",
+    "usage": "被惊到、目瞪口呆",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "狗头": {
+    "file": "7702978ecd380e455ef69c523dc7dc57.jpg",
+    "description": "经典doge柴犬歪头",
+    "usage": "反讽、调侃、阴阳怪气保命",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "陷入沉思": {
+    "file": "7f93d0dbf29c61c36fced7ceaa91561d.jpg",
+    "description": "鹦鹉兄弟呆住了写着'陷入沉思'",
+    "usage": "对方说了需要细想的话，一时不知道怎么回",
+    "category": "困惑/疑问类",
+    "frequency": "low"
+  },
+  "失礼了": {
+    "file": "81e6f0347db74934d0ddbd61c63eb939.jpg",
+    "description": "戴帽子小人鞠躬写着'失礼了'",
+    "usage": "不好意思、冒犯了、假客气",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "猫猫点赞": {
+    "file": "877e2bf7ae80e6e06bf0d149f01b1e9b.jpg",
+    "description": "腮红猫咪竖大拇指",
+    "usage": "又生气又觉得有道理、不得不服",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "可怜": {
+    "file": "8dbe5e18d5e9a55efd6d49e21a8e1d55.jpg",
+    "description": "可怜巴巴的眼神",
+    "usage": "装可怜求原谅",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "喝奶茶": {
+    "file": "91c6fb7defa1e1ddf8f7eb88dfa6a703.jpg",
+    "description": "小人默默喝奶茶",
+    "usage": "围观、看戏、事不关己",
+    "category": "围观/吃瓜类",
+    "frequency": "low"
+  },
+  "忍住哭": {
+    "file": "93e57e61900df93bccf81d85d318b7c4.jpg",
+    "description": "小人忍着不哭写着'忍住哭'",
+    "usage": "快绷不住了、憋屈",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "慌张狗": {
+    "file": "a32d75b90b7552c94ba6f5db4576210f.jpg",
+    "description": "狗头慌了的表情",
+    "usage": "被说中了、心虚、慌了",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "怒": {
+    "file": "ae3d00c8a17f905a5f78b2c10cf51035.jpg",
+    "description": "暴怒的小人",
+    "usage": "真的生气了",
+    "category": "愤怒/暴躁类",
+    "frequency": "low"
+  },
+  "托腮思考": {
+    "file": "b0abd354b5bbe6f620b48f95ee51a0d8.jpg",
+    "description": "模糊的黄色emoji托着腮歪头",
+    "usage": "若有所思、在琢磨对方的话",
+    "category": "困惑/疑问类",
+    "frequency": "low"
+  },
+  "狗车": {
+    "file": "b0caef58df27ab9fffeb047232bbdc0e.jpg",
+    "description": "狗头开着小车",
+    "usage": "润了、跑路、溜了溜了",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "裂开": {
+    "file": "b3468fca5d3e755c480f8478f6b381ea.jpg",
+    "description": "扭曲变形的难过emoji",
+    "usage": "裂开了、心碎、崩溃",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "边吃边哭": {
+    "file": "b783efbe902b9573e014db72856f75ad.jpg",
+    "description": "小人一边吃东西一边哭",
+    "usage": "化悲痛为食欲、又丧又饿",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "呆": {
+    "file": "b9fc5100794eec45ff12e04058e81f8a.jpg",
+    "description": "小人呆呆地看",
+    "usage": "脑子空白、发呆",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "泪目": {
+    "file": "bce2f4029bfde33360e95a95891e0215.jpg",
+    "description": "小人水汪汪的大眼睛",
+    "usage": "被感动到、快哭了",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "淡定": {
+    "file": "c1a2b06536882b3b5052153f31d8106e.jpg",
+    "description": "小人面无表情淡定",
+    "usage": "无所谓、稳如老狗",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "微妙": {
+    "file": "c28d3b76cb43522b8a24f797b676a19a.jpg",
+    "description": "小黄人微妙的笑容",
+    "usage": "意味深长、你懂的",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "嗯": {
+    "file": "c335668479b5c109ed9eca4b0886d21d.jpg",
+    "description": "小人微微困惑的表情",
+    "usage": "轻度疑问，'嗯？你说啥？'",
+    "category": "困惑/疑问类",
+    "frequency": "low"
+  },
+  "疯狂": {
+    "file": "c3a220eb8ed5bc550c509b5d9f9bbaa4.jpg",
+    "description": "小人疯狂大笑的表情",
+    "usage": "对方说了特别搞笑的话，笑疯了",
+    "category": "开心/得意类",
+    "frequency": "low"
+  },
+  "流汗": {
+    "file": "c83f0c447e65521558718461d4ab0930.jpg",
+    "description": "小人紧张流汗",
+    "usage": "尴尬、心虚、冷汗",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "看看": {
+    "file": "cfdce626cf3b4907df380a8fc8894e16.jpg",
+    "description": "小人转头看",
+    "usage": "观望、凑过来看热闹",
+    "category": "围观/吃瓜类",
+    "frequency": "low"
+  },
+  "六": {
+    "file": "d4bef1e6d4e654f3f6d2f148448848ad.jpg",
+    "description": "大写的6配一个表情脸",
+    "usage": "666、牛批、对方做了厉害的事",
+    "category": "开心/得意类",
+    "frequency": "low"
+  },
+  "拳头": {
+    "file": "d8a8f02a728107052e97d2c743675fa2.jpg",
+    "description": "握紧的拳头",
+    "usage": "忍不住想打人",
+    "category": "愤怒/暴躁类",
+    "frequency": "low"
+  },
+  "大哭": {
+    "file": "db362d618cc84801ac1547f0f0a75753.jpg",
+    "description": "小人哗哗流泪",
+    "usage": "夸张地哭，搞笑式伤心",
+    "category": "难过/委屈类",
+    "frequency": "low"
+  },
+  "审视": {
+    "file": "df403b0c80aac5d0137b3b8b44fc393b.jpg",
+    "description": "小人投来审视的目光",
+    "usage": "怀疑对方在扯淡，仔细打量",
+    "category": "困惑/疑问类",
+    "frequency": "low"
+  },
+  "敢吗": {
+    "file": "e359b57527805a4441f66992e690c54e.jpg",
+    "description": "小人质问'敢吗'",
+    "usage": "挑衅、激将",
+    "category": "愤怒/暴躁类",
+    "frequency": "low"
+  },
+  "吃手手": {
+    "file": "e4bd4ec1346ec6fa896d919cb9827c5d.jpg",
+    "description": "小人咬手指",
+    "usage": "紧张、期待、小心翼翼",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "害羞": {
+    "file": "e69fc80cd5dc3ff4225810298a1e0141.jpg",
+    "description": "小人红着脸害羞",
+    "usage": "不好意思、被夸了",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "嫌弃": {
+    "file": "e6faddeadd8f61e81623b4834b90e42d.jpg",
+    "description": "小人一脸嫌弃",
+    "usage": "看不上、鄙视",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "阿巴阿巴": {
+    "file": "eb54ba15ef699a94925a7bec5024830d.jpg",
+    "description": "猫猫写着'阿巴阿巴'",
+    "usage": "说不出话来、语无伦次、脑子宕机",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "脸红": {
+    "file": "f4afefaaa1153deb18821edf6c9244a1.jpg",
+    "description": "小人微微脸红",
+    "usage": "有点不好意思",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "花花": {
+    "file": "f6ed2a3e860968f2f84f1dc317578b81.jpg",
+    "description": "小人头顶小花笑",
+    "usage": "开心、可爱、心情好",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "捂嘴": {
+    "file": "fad7582c03e37cc5b3607b1fa9375cce.jpg",
+    "description": "小人捂嘴",
+    "usage": "偷笑、惊讶不敢说",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "兔兔": {
+    "file": "fc2431298686a8e93b3093cc68610a46.jpg",
+    "description": "白兔子微微不开心",
+    "usage": "轻微委屈、小情绪",
+    "category": "可爱/撒娇类",
+    "frequency": "low"
+  },
+  "黑猫": {
+    "file": "fe33d20b1fd9679b98cf8382f186c909.jpg",
+    "description": "黑猫戴橙色帽子",
+    "usage": "酷、沉稳、看戏",
+    "category": "其他",
+    "frequency": "low"
+  },
+  "呲牙嘻嘻": {
+    "file": "05a851689355ec164a6234db68d3455f.jpg",
+    "description": "一个呲牙嘻嘻的小人",
+    "usage": "自己说了比较开玩笑的话，用来缓和气氛",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  },
+  "翻白眼无语": {
+    "file": "07de28ffbd111fa0cf0f709ed4b2cd04.jpg",
+    "description": "小人翻白眼",
+    "usage": "对对方说的话表示无语",
+    "category": "无语/嫌弃类",
+    "frequency": "low"
+  },
+  "哭泣熊": {
+    "file": "485952094f45745d7dc578852781c6a9.jpg",
+    "description": "哭泣的熊脸",
+    "usage": "欣慰的哭了或者感动的哭了",
+    "category": "搞怪/玩梗类",
+    "frequency": "low"
+  }
+}

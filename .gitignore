@@ -1,0 +1,36 @@
+# ===== 敏感数据 =====
+# 运行时配置（含 API Key、会话记录、记忆数据库）
+.clawdbot-dev/
+.clawdbot/
+
+# bot 自动生成的私人记忆（对特定用户的长期记忆 + 每日/每周聊天摘要）
+clawd-dev/memory/people/
+clawd-dev/memory/weekly/
+clawd-dev/memory/20*.md
+
+# TTS 音色克隆源音频
+语音放置/
+
+# ===== 第三方依赖（体积大，不属于本项目） =====
+# Clawdbot 框架（1.29 GB）
+clawdbot-2026.1.24/
+
+# NapCat QQ 协议桥（429 MB）
+NapCat/
+
+# Python 虚拟环境
+wcf-deps/venv/
+
+# Node 依赖
+node_modules/
+
+# ===== 备份与临时文件 =====
+*.bak
+*.bak-*
+*.lock
+*.log
+
+# ===== 系统文件 =====
+Thumbs.db
+Desktop.ini
+.DS_Store

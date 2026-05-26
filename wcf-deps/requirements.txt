@@ -1,0 +1,4 @@
+# WeChatFerry 微信协议桥
+# 适配 PC 微信 3.9.12.51
+wcferry>=39.5.0
+wcfhttp>=39.5.0
